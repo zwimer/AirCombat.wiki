@@ -1,4 +1,4 @@
-#Future Plans
+#For the player
 
 ##Player notifications
 - Flash the screen a shade of red whenever the player is injured
@@ -18,6 +18,8 @@
 
 - Weapon specialization
 	- Missles deal extra damage to bosses
+
+#For the programmer
 
 ##Organization
 - Organize files into sub-directories as more classes are added
