@@ -1,5 +1,3 @@
-#Issues
-
 ##Unimplemented features
 
 - Game over currently does nothing.
