@@ -7,11 +7,15 @@
 - Create settings class and GUI
 	
 ##Possible additions
+- Bosses
+- Levels
 - A tutorial
 - PowerUps
 	- Supply planes
 	- Health packs
 - An ammo class (with limited shots)
+- New winning conditions
+
 - Weapon specialization
 	- Missles deal extra damage to bosses
 
