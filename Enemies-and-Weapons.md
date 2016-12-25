@@ -2,7 +2,7 @@
 
 ##Types
 
-1. [Bullet](Bullet)
+1. [Bullet](#Bullet)
 2. Missile
 
 <a name="Bullet"><h3>Bullet</h3></a>
