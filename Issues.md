@@ -3,6 +3,7 @@
 ##Unimplemented features
 
 - Game over currently does nothing.
+- Support for allowing multiple keys to be pushed simultaneously.
 
 ##Performance issues
 
