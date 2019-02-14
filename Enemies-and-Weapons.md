@@ -1,6 +1,6 @@
-#Projectiles
+# Projectiles
 
-##Types
+## Types
 
 1. [Bullet](#Bullet)
 2. [Missile](#Missile)
