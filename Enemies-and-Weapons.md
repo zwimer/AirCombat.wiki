@@ -15,7 +15,7 @@
 
 <a name="Missile"><h3>Missile</h3></a>
 
-&nbsp; ![Bullet] (https://github.com/zwimer/AirCombat/blob/master/AirCombat/images/Missile.png) 
+![Bullet] (https://github.com/zwimer/AirCombat/blob/master/AirCombat/images/Missile.png)
 &nbsp; ![Bullet] (https://github.com/zwimer/AirCombat/blob/master/AirCombat/images/Missile.png) 
 &nbsp; ![Bullet] (https://github.com/zwimer/AirCombat/blob/master/AirCombat/images/Missile.png) 
 &nbsp; ![Bullet] (https://github.com/zwimer/AirCombat/blob/master/AirCombat/images/Missile.png) 
